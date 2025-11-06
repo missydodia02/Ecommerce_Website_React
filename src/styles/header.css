@@ -1,0 +1,60 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #f8f9fa;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Logo section side-by-side (icon + text together in one line) */
+.logo-section {
+  display: flex;
+  align-items: center;   /* vertical center */
+  gap: 10px;
+}
+
+/* App icon style */
+.appicon {
+  font-size: 35px;
+  color: #007bff;
+}
+
+/* Text block — logo + tagline together horizontally */
+.logo-text {
+  display: flex;
+  flex-direction: row;     /* 👈 important: row = same line */
+  align-items: baseline;   /* aligns text properly with icon */
+  gap: 8px;                /* space between text and tagline */
+}
+
+/* ShopKart name */
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Tagline italic and light */
+.tagline {
+  font-size: 14px;
+  font-style: italic;
+  color: #777;
+}
+
+/* Right icons */
+.icons {
+  display: flex;
+  gap: 20px;
+}
+
+.icon {
+  font-size: 22px;
+  color: #555;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.icon:hover {
+  color: #007bff;
+}
