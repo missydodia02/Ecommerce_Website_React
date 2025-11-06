@@ -3,8 +3,8 @@
   justify-content: space-between;
   align-items: center;
   padding: 15px 40px;
-  background-color: #f8f9fa;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #ffffff;
+  box-shadow: 0 2px 5px rgba(225, 210, 210, 0.1);
 }
 
 /* Logo section side-by-side (icon + text together in one line) */
@@ -16,8 +16,8 @@
 
 /* App icon style */
 .appicon {
-  font-size: 35px;
-  color: #007bff;
+  font-size: 50px;
+  color: #0a437d;
 }
 
 /* Text block — logo + tagline together horizontally */
@@ -25,21 +25,21 @@
   display: flex;
   flex-direction: row;     /* 👈 important: row = same line */
   align-items: baseline;   /* aligns text properly with icon */
-  gap: 8px;                /* space between text and tagline */
+  gap: 15px;                /* space between text and tagline */
 }
 
 /* ShopKart name */
 .logo {
-  font-size: 24px;
+  font-size: 30px;
   font-weight: bold;
-  color: #333;
+  color: #0a437d;
 }
 
 /* Tagline italic and light */
 .tagline {
-  font-size: 14px;
+  font-size: 15px;
   font-style: italic;
-  color: #777;
+  color: #071c2f;
 }
 
 /* Right icons */
@@ -49,12 +49,12 @@
 }
 
 .icon {
-  font-size: 22px;
-  color: #555;
+  font-size: 30px;
+  color: #0a437d;
   cursor: pointer;
   transition: 0.2s;
 }
 
 .icon:hover {
-  color: #007bff;
+  color: #555;
 }

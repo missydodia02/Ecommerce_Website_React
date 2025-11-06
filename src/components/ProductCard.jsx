@@ -9,7 +9,8 @@ function ProductCard({ product }) {
     <div className="product-card" onClick={() => navigate(`/product/${product.id}`)}>
       <img src={product.image} alt={product.title} />
       <h3>{product.title}</h3>
-      <p>${product.price}</p>
+      <p>₹{product.price*88}</p>
+      <p>⭐{product.rating.rate}</p>
     </div>
   );
 }

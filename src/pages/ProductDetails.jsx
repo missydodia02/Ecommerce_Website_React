@@ -39,6 +39,7 @@ const ProductDetails = () => {
           <p className="text-lg font-medium mb-4 text-green-600">
             ₹ {product.price}
           </p>
+          <p className="text-gray-600 mb-4">Rating: ⭐{product.rating.rate}</p>
           <p className="text-gray-700 mb-4">{product.description}</p>
 
           {/* <button className="bg-blue-600 text-white px-5 py-2 rounded-xl hover:bg-blue-700">
